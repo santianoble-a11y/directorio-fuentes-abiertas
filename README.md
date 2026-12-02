@@ -1,4 +1,4 @@
-# Fuentes abiertas — lanzador manual (prototipo 0.3)
+# Directorio de Fuentes de Consulta — Ecuador
 
 Directorio unificado para filtrar fuentes por nombre, tema o categoría, seleccionar las pertinentes, abrirlas manualmente en pestañas y llevar una checklist temporal.
 
